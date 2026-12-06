@@ -1,0 +1,5 @@
+Timestamp,Image Index,Predicted Label,Actual Label,Confidence (%),Correct
+2026-12-07 00:22:26,1885,Trouser,Trouser,100.0,True
+2026-12-07 00:22:26,2468,Trouser,Trouser,100.0,True
+2026-12-07 00:22:26,6048,Trouser,Trouser,99.99,True
+2026-12-07 00:22:26,6021,Trouser,Trouser,100.0,True
